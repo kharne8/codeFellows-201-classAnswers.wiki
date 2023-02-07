@@ -1,1 +1,3 @@
 [How to Use System Restore](https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131)
+
+Windows System Restore is a good tool because it allows you to revert your computer's system files, installed applications, and registry settings to a previous state, in case of system instability, malware infection, or other problems. This can help you fix issues without having to perform a complete reinstallation of the operating system, preserving your personal files and configuration.
