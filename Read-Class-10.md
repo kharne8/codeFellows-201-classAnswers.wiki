@@ -1,3 +1,4 @@
 [Article - How to Get started with Veeam Free Edition](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html) [Veeam Agent for Microsoft Windows Free User Guide](https://www.veeam.com/documentation-guides-datasheets.html?productId=42&version=product:42/162)
 ***
 
+Veeam is a backup and disaster recovery software solution designed for virtualized and cloud-based workloads. It offers fast backups and recoveries, replication and monitoring capabilities, and easy-to-use interface with integration capabilities. It provides comprehensive backup and recovery solutions for organizations, ensuring that their data is protected in the event of a disaster.
