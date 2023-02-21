@@ -1,0 +1,4 @@
+https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform
+***
+
+1. pfSense is an open-source firewall and router platform that can be used to secure and manage networks. It has a web-based GUI that makes it easy to configure and manage firewall rules, virtual private network (VPN) connections, and network monitoring tools. It also has powerful firewall capabilities that can be used to protect networks from malicious traffic. Additionally, pfSense supports various VPN protocols, which can be used to securely connect remote offices or individual users to the network. 
