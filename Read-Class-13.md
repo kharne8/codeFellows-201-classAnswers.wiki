@@ -1,0 +1,5 @@
+Reading
+[Importance of Virtualization in the Amazon EC2 Cloud](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/)
+***
+
+1. Virtualization is critical role in Amazon's EC2 cloud by enabling the delivery of scalable resources to customers. Virtualization isolates individual customers' computing environments, which helps to improve utilization, security, and ease of management of multiple environments on a single physical host. Also EC2 offers different types of virtualization, such as hardware assisted virtualization and paravirtualization(optimized virtualization for resource sharing on a host), to provide an optimal performance and flexibility to the customers. Overall, virtualization is essential in the Amazon EC2 cloud to ensure efficient utilization of resources and provide a reliable and secure computing environment.
