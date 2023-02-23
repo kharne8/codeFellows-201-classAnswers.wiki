@@ -1,0 +1,4 @@
+[How to remove malware from your Windows PC](https://www.pcworld.com/article/243818/how-to-remove-malware-from-your-windows-pc.html)
+***
+
+- Malware can be a serious threat to a Windows PC, and it's important to know how to remove it.Knowing how to remove malware, including the use of antivirus and anti-malware software, as well as manual removal methods is an important skill to have as a IT professional. We need to emphasizes the importance of taking proactive measures to prevent malware infections, such as using antivirus and anti-malware software and know how to manually removing malware if necessary.
